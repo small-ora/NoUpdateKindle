@@ -1,0 +1,52 @@
+{
+    "items": [
+        {
+            "name": "禁止 OTA 更新",
+            "priority": -1,
+            "items": [
+                {
+                    "name": "诊断：写入测试日志",
+                    "priority": 0,
+                    "action": "bin/diagnose.sh",
+                    "exitmenu": true
+                },
+                {
+                    "name": "启用 OTA 屏蔽",
+                    "priority": 1,
+                    "action": "bin/enable.sh",
+                    "exitmenu": true
+                },
+                {
+                    "name": "恢复 OTA 更新",
+                    "priority": 2,
+                    "action": "bin/disable.sh",
+                    "exitmenu": true
+                },
+                {
+                    "name": "查看状态",
+                    "priority": 3,
+                    "action": "bin/status.sh",
+                    "exitmenu": true
+                },
+                {
+                    "name": "重新确保屏蔽",
+                    "priority": 4,
+                    "action": "bin/ensure.sh",
+                    "exitmenu": true
+                },
+                {
+                    "name": "启用网络后备屏蔽",
+                    "priority": 5,
+                    "action": "bin/enable-network.sh",
+                    "exitmenu": true
+                },
+                {
+                    "name": "关闭网络后备屏蔽",
+                    "priority": 6,
+                    "action": "bin/disable-network.sh",
+                    "exitmenu": true
+                }
+            ]
+        }
+    ]
+}
